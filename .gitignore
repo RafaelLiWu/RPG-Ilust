@@ -1,0 +1,34 @@
+# Dependências & Build (quando o protótipo for inicializado)
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+*.local
+
+# Logs & Variáveis de Ambiente
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários de Arte & OS
+*.psd.tmp
+*.kra~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs & Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
