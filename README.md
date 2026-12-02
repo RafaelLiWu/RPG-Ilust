@@ -58,7 +58,7 @@ Você assume o papel de protagonistas marcados por guerra, isolamento, cativeiro
 ## 🛠️ Fluxo de Desenvolvimento (Logística)
 
 Este repositório segue logística estruturada de produção de jogos:
-1. Toda tarefa de mecânica, lore, balanceamento ou arte é rastreada nas [**Issues**](../../issues) e vinculada a uma [**Milestone**](../../milestones).
+1. Toda tarefa de mecânica, lore, balanceamento ou arte é rastreada nas [**Issues**](https://github.com/RafaelLiWu/RPG-Ilust/issues) e vinculada a uma [**Milestone**](https://github.com/RafaelLiWu/RPG-Ilust/milestones).
 2. Alterações são desenvolvidas em branches dedicadas (`feat/*`, `art/*`, `docs/*`, `fix/*`) seguindo [CONTRIBUTING.md](CONTRIBUTING.md).
 3. As pastas em `assets/` já estão padronizadas para receber ícones e sprites finais sem precisar reescrever o código do jogo.
 
